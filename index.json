@@ -3,7 +3,8 @@
     {
       "name": "Okara",
       "tehsils": [
-        { "name": "Okara", "file": "Okara/okara.json" }
+        { "name": "Okara", "file": "Okara/okara.json" },
+        { "name": "Renala Khurd", "file": "Okara/renala_khurd.json" }
       ]
     }
   ]
