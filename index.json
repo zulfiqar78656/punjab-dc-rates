@@ -6,6 +6,17 @@
         { "name": "Okara", "file": "Okara/okara.json" },
         { "name": "Renala Khurd", "file": "Okara/renala_khurd.json" }
       ]
+    },
+    {
+      "name": "Attock",
+      "tehsils": [
+        { "name": "Attock", "file": "Attock/attock.json" },
+        { "name": "Fatehjang", "file": "Attock/fatehjang.json" },
+        { "name": "Hassanabdal", "file": "Attock/hassanabdal.json" },
+        { "name": "Hazro", "file": "Attock/hazro.json" },
+        { "name": "Jand", "file": "Attock/jand.json" },
+        { "name": "Pindi Gheb", "file": "Attock/pindi_gheb.json" }
+      ]
     }
   ]
 }
