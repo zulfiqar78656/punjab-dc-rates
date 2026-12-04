@@ -4,7 +4,8 @@
       "name": "Okara",
       "tehsils": [
         { "name": "Okara", "file": "Okara/okara.json" },
-        { "name": "Renala Khurd", "file": "Okara/renala_khurd.json" }
+        { "name": "Renala Khurd", "file": "Okara/renala_khurd.json" },
+        { "name": "Depal Pur", "file": "Okara/depal_pur.json" }
       ]
     },
     {
@@ -16,6 +17,16 @@
         { "name": "Hazro", "file": "Attock/hazro.json" },
         { "name": "Jand", "file": "Attock/jand.json" },
         { "name": "Pindi Gheb", "file": "Attock/pindi_gheb.json" }
+      ]
+    },
+    {
+      "name": "Bahawalnagar",
+      "tehsils": [
+        { "name": "Bahawalnagar", "file": "Bahawalnagar/bahawal_nagar.json" },
+        { "name": "Bahawalnagar", "file": "Bahawalnagar/chishtian.json" },
+        { "name": "Bahawalnagar", "file": "Bahawalnagar/fort_abbas.json" },
+        { "name": "Bahawalnagar", "file": "Bahawalnagar/haroon_abad.json" },
+        { "name": "Bahawalnagar", "file": "Bahawalnagar/minchin_abad.json" }
       ]
     }
   ]
