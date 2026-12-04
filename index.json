@@ -23,10 +23,10 @@
       "name": "Bahawalnagar",
       "tehsils": [
         { "name": "Bahawalnagar", "file": "Bahawalnagar/bahawal_nagar.json" },
-        { "name": "Bahawalnagar", "file": "Bahawalnagar/chishtian.json" },
-        { "name": "Bahawalnagar", "file": "Bahawalnagar/fort_abbas.json" },
-        { "name": "Bahawalnagar", "file": "Bahawalnagar/haroon_abad.json" },
-        { "name": "Bahawalnagar", "file": "Bahawalnagar/minchin_abad.json" }
+        { "name": "Chishtian", "file": "Bahawalnagar/chishtian.json" },
+        { "name": "Fort Abbas", "file": "Bahawalnagar/fort_abbas.json" },
+        { "name": "Haroon Abad", "file": "Bahawalnagar/haroon_abad.json" },
+        { "name": "Minchin Abad", "file": "Bahawalnagar/minchin_abad.json" }
       ]
     }
   ]
