@@ -25,8 +25,334 @@
         { "name": "Bahawalnagar", "file": "Bahawalnagar/bahawal_nagar.json" },
         { "name": "Chishtian", "file": "Bahawalnagar/chishtian.json" },
         { "name": "Fort Abbas", "file": "Bahawalnagar/fort_abbas.json" },
-        { "name": "Haroon Abad", "file": "Bahawalnagar/haroon_abad.json" },
-        { "name": "Minchin Abad", "file": "Bahawalnagar/minchin_abad.json" }
+        { "name": "Haroonabad", "file": "Bahawalnagar/haroon_abad.json" },
+        { "name": "Minchinabad", "file": "Bahawalnagar/minchin_abad.json" }
+      ]
+    },
+    {
+      "name": "Bahawalpur",
+      "tehsils": [
+        { "name": "Bahawalpur City", "file": "Bahawalpur/bahawalpur_city.json" },
+        { "name": "Bahawalpur Saddar", "file": "Bahawalpur/bahawalpur_saddar.json" },
+        { "name": "Ahmadpur East", "file": "Bahawalpur/ahmadpur_east.json" },
+        { "name": "Hasilpur", "file": "Bahawalpur/hasilpur.json" },
+        { "name": "Khairpur Tamewali", "file": "Bahawalpur/khairpur_tamewali.json" },
+        { "name": "Yazman", "file": "Bahawalpur/yazman.json" }
+      ]
+    },
+    {
+      "name": "Bhakkar",
+      "tehsils": [
+        { "name": "Bhakkar", "file": "Bhakkar/bhakkar.json" },
+        { "name": "Darya Khan", "file": "Bhakkar/darya_khan.json" },
+        { "name": "Kallur Kot", "file": "Bhakkar/kallur_kot.json" },
+        { "name": "Mankera", "file": "Bhakkar/mankera.json" }
+      ]
+    },
+    {
+      "name": "Chakwal",
+      "tehsils": [
+        { "name": "Chakwal", "file": "Chakwal/chakwal.json" },
+        { "name": "Choa Saidan Shah", "file": "Chakwal/choa_saidan_shah.json" },
+        { "name": "Kallar Kahar", "file": "Chakwal/kallar_kahar.json" }
+      ]
+    },
+    {
+      "name": "Chiniot",
+      "tehsils": [
+        { "name": "Chiniot", "file": "Chiniot/chiniot.json" },
+        { "name": "Bhawana", "file": "Chiniot/bhawana.json" },
+        { "name": "Lalian", "file": "Chiniot/lalian.json" }
+      ]
+    },
+    {
+      "name": "Dera Ghazi Khan",
+      "tehsils": [
+        { "name": "Dera Ghazi Khan", "file": "Dera_Ghazi_Khan/dera_ghazi_khan.json" },
+        { "name": "De-Excluded Area DG Khan", "file": "Dera_Ghazi_Khan/de_excluded_area.json" },
+        { "name": "Kot Chutta", "file": "Dera_Ghazi_Khan/kot_chutta.json" }
+      ]
+    },
+    {
+      "name": "Faisalabad",
+      "tehsils": [
+        { "name": "Faisalabad City", "file": "Faisalabad/faisalabad_city.json" },
+        { "name": "Faisalabad Saddar", "file": "Faisalabad/faisalabad_saddar.json" },
+        { "name": "Chak Jhumra", "file": "Faisalabad/chak_jhumra.json" },
+        { "name": "Jaranwala", "file": "Faisalabad/jaranwala.json" },
+        { "name": "Samundri", "file": "Faisalabad/samundri.json" },
+        { "name": "Tandlianwala", "file": "Faisalabad/tandlianwala.json" }
+      ]
+    },
+    {
+      "name": "Gujranwala",
+      "tehsils": [
+        { "name": "Gujranwala City", "file": "Gujranwala/gujranwala_city.json" },
+        { "name": "Gujranwala Saddar", "file": "Gujranwala/gujranwala_saddar.json" },
+        { "name": "Kamoke", "file": "Gujranwala/kamoke.json" },
+        { "name": "Nowshera Virkan", "file": "Gujranwala/nowshera_virkan.json" }
+      ]
+    },
+    {
+      "name": "Gujrat",
+      "tehsils": [
+        { "name": "Gujrat", "file": "Gujrat/gujrat.json" },
+        { "name": "Kharian", "file": "Gujrat/kharian.json" },
+        { "name": "Sarai Alamgir", "file": "Gujrat/sarai_alamgir.json" },
+        { "name": "Jalalpur Jattan", "file": "Gujrat/jalalpur_jattan.json" },
+        { "name": "Kunjah", "file": "Gujrat/kunjah.json" }
+      ]
+    },
+    {
+      "name": "Hafizabad",
+      "tehsils": [
+        { "name": "Hafizabad", "file": "Hafizabad/hafizabad.json" },
+        { "name": "Pindi Bhattian", "file": "Hafizabad/pindi_bhattian.json" }
+      ]
+    },
+    {
+      "name": "Jhang",
+      "tehsils": [
+        { "name": "Jhang", "file": "Jhang/jhang.json" },
+        { "name": "Ahmadpur Sial", "file": "Jhang/ahmadpur_sial.json" },
+        { "name": "18 Hazari", "file": "Jhang/18_hazari.json" },
+        { "name": "Shorkot", "file": "Jhang/shorkot.json" }
+      ]
+    },
+    {
+      "name": "Jhelum",
+      "tehsils": [
+        { "name": "Jhelum", "file": "Jhelum/jhelum.json" },
+        { "name": "Dina", "file": "Jhelum/dina.json" },
+        { "name": "Pind Dadan Khan", "file": "Jhelum/pind_dadan_khan.json" },
+        { "name": "Sohawa", "file": "Jhelum/sohawa.json" }
+      ]
+    },
+    {
+      "name": "Kasur",
+      "tehsils": [
+        { "name": "Kasur", "file": "Kasur/kasur.json" },
+        { "name": "Chunian", "file": "Kasur/chunian.json" },
+        { "name": "Kot Radha Kishan", "file": "Kasur/kot_radha_kishan.json" },
+        { "name": "Pattoki", "file": "Kasur/pattoki.json" }
+      ]
+    },
+    {
+      "name": "Khanewal",
+      "tehsils": [
+        { "name": "Khanewal", "file": "Khanewal/khanewal.json" },
+        { "name": "Jahanian", "file": "Khanewal/jahanian.json" },
+        { "name": "Kabirwala", "file": "Khanewal/kabirwala.json" },
+        { "name": "Mian Channu", "file": "Khanewal/mian_channu.json" }
+      ]
+    },
+    {
+      "name": "Khushab",
+      "tehsils": [
+        { "name": "Khushab", "file": "Khushab/khushab.json" },
+        { "name": "Noorpur Thal", "file": "Khushab/noorpur_thal.json" },
+        { "name": "Quaidabad", "file": "Khushab/quaidabad.json" },
+        { "name": "Naushera", "file": "Khushab/naushera.json" }
+      ]
+    },
+    {
+      "name": "Kot Addu",
+      "tehsils": [
+        { "name": "Kot Addu", "file": "Kot_Addu/kot_addu.json" },
+        { "name": "Chowk Sarwar Shaheed", "file": "Kot_Addu/chowk_sarwar_shaheed.json" }
+      ]
+    },
+    {
+      "name": "Lahore",
+      "tehsils": [
+        { "name": "Lahore City", "file": "Lahore/lahore_city.json" },
+        { "name": "Lahore Cantt", "file": "Lahore/lahore_cantt.json" },
+        { "name": "Model Town", "file": "Lahore/model_town.json" },
+        { "name": "Raiwind", "file": "Lahore/raiwind.json" },
+        { "name": "Shalimar", "file": "Lahore/shalimar.json" }
+      ]
+    },
+    {
+      "name": "Layyah",
+      "tehsils": [
+        { "name": "Layyah", "file": "Layyah/layyah.json" },
+        { "name": "Chaubara", "file": "Layyah/chaubara.json" },
+        { "name": "Karor Lal Esan", "file": "Layyah/karor_lal_esan.json" }
+      ]
+    },
+    {
+      "name": "Lodhran",
+      "tehsils": [
+        { "name": "Lodhran", "file": "Lodhran/lodhran.json" },
+        { "name": "Dunyapur", "file": "Lodhran/dunyapur.json" },
+        { "name": "Kahror Pacca", "file": "Lodhran/kahror_pacca.json" }
+      ]
+    },
+    {
+      "name": "Mandi Bahauddin",
+      "tehsils": [
+        { "name": "Mandi Bahauddin", "file": "Mandi_Bahauddin/mandi_bahauddin.json" },
+        { "name": "Malakwal", "file": "Mandi_Bahauddin/malakwal.json" },
+        { "name": "Phalia", "file": "Mandi_Bahauddin/phalia.json" }
+      ]
+    },
+    {
+      "name": "Mianwali",
+      "tehsils": [
+        { "name": "Mianwali", "file": "Mianwali/mianwali.json" },
+        { "name": "Isakhel", "file": "Mianwali/isakhel.json" },
+        { "name": "Piplan", "file": "Mianwali/piplan.json" }
+      ]
+    },
+    {
+      "name": "Multan",
+      "tehsils": [
+        { "name": "Multan City", "file": "Multan/multan_city.json" },
+        { "name": "Multan Saddar", "file": "Multan/multan_saddar.json" },
+        { "name": "Jalalpur Pirwala", "file": "Multan/jalalpur_pirwala.json" },
+        { "name": "Shujabad", "file": "Multan/shujabad.json" }
+      ]
+    },
+    {
+      "name": "Murree",
+      "tehsils": [
+        { "name": "Murree", "file": "Murree/murree.json" },
+        { "name": "Kotli Sattian", "file": "Murree/kotli_sattian.json" }
+      ]
+    },
+    {
+      "name": "Muzaffargarh",
+      "tehsils": [
+        { "name": "Muzaffargarh", "file": "Muzaffargarh/muzaffargarh.json" },
+        { "name": "Alipur", "file": "Muzaffargarh/alipur.json" },
+        { "name": "Jatoi", "file": "Muzaffargarh/jatoi.json" }
+      ]
+    },
+    {
+      "name": "Nankana Sahib",
+      "tehsils": [
+        { "name": "Nankana Sahib", "file": "Nankana_Sahib/nankana_sahib.json" },
+        { "name": "Sangla Hill", "file": "Nankana_Sahib/sangla_hill.json" },
+        { "name": "Shah Kot", "file": "Nankana_Sahib/shah_kot.json" }
+      ]
+    },
+    {
+      "name": "Narowal",
+      "tehsils": [
+        { "name": "Narowal", "file": "Narowal/narowal.json" },
+        { "name": "Shakargarh", "file": "Narowal/shakargarh.json" },
+        { "name": "Zafarwal", "file": "Narowal/zafarwal.json" }
+      ]
+    },
+    {
+      "name": "Pakpattan",
+      "tehsils": [
+        { "name": "Pakpattan", "file": "Pakpattan/pakpattan.json" },
+        { "name": "Arifwala", "file": "Pakpattan/arifwala.json" }
+      ]
+    },
+    {
+      "name": "Rahim Yar Khan",
+      "tehsils": [
+        { "name": "Rahim Yar Khan", "file": "Rahim_Yar_Khan/rahim_yar_khan.json" },
+        { "name": "Khanpur", "file": "Rahim_Yar_Khan/khanpur.json" },
+        { "name": "Liaquatpur", "file": "Rahim_Yar_Khan/liaquatpur.json" },
+        { "name": "Sadiqabad", "file": "Rahim_Yar_Khan/sadiqabad.json" }
+      ]
+    },
+    {
+      "name": "Rajanpur",
+      "tehsils": [
+        { "name": "Rajanpur", "file": "Rajanpur/rajanpur.json" },
+        { "name": "Jampur", "file": "Rajanpur/jampur.json" },
+        { "name": "Rojhan", "file": "Rajanpur/rojhan.json" }
+      ]
+    },
+    {
+      "name": "Rawalpindi",
+      "tehsils": [
+        { "name": "Rawalpindi", "file": "Rawalpindi/rawalpindi.json" },
+        { "name": "Gujar Khan", "file": "Rawalpindi/gujar_khan.json" },
+        { "name": "Kahuta", "file": "Rawalpindi/kahuta.json" },
+        { "name": "Kallar Syedan", "file": "Rawalpindi/kallar_syedan.json" },
+        { "name": "Taxila", "file": "Rawalpindi/taxila.json" }
+      ]
+    },
+    {
+      "name": "Sahiwal",
+      "tehsils": [
+        { "name": "Sahiwal", "file": "Sahiwal/sahiwal.json" },
+        { "name": "Chichawatni", "file": "Sahiwal/chichawatni.json" }
+      ]
+    },
+    {
+      "name": "Sargodha",
+      "tehsils": [
+        { "name": "Sargodha", "file": "Sargodha/sargodha.json" },
+        { "name": "Bhalwal", "file": "Sargodha/bhalwal.json" },
+        { "name": "Bhera", "file": "Sargodha/bhera.json" },
+        { "name": "Kot Momin", "file": "Sargodha/kot_momin.json" },
+        { "name": "Sahiwal", "file": "Sargodha/sahiwal_sargodha.json" },
+        { "name": "Shahpur", "file": "Sargodha/shahpur.json" },
+        { "name": "Sillanwali", "file": "Sargodha/sillanwali.json" }
+      ]
+    },
+    {
+      "name": "Sheikhupura",
+      "tehsils": [
+        { "name": "Sheikhupura", "file": "Sheikhupura/sheikhupura.json" },
+        { "name": "Ferozewala", "file": "Sheikhupura/ferozewala.json" },
+        { "name": "Muridke", "file": "Sheikhupura/muridke.json" },
+        { "name": "Safdarabad", "file": "Sheikhupura/safdarabad.json" },
+        { "name": "Sharakpur", "file": "Sheikhupura/sharakpur.json" }
+      ]
+    },
+    {
+      "name": "Sialkot",
+      "tehsils": [
+        { "name": "Sialkot", "file": "Sialkot/sialkot.json" },
+        { "name": "Daska", "file": "Sialkot/daska.json" },
+        { "name": "Pasrur", "file": "Sialkot/pasrur.json" },
+        { "name": "Sambrial", "file": "Sialkot/sambrial.json" }
+      ]
+    },
+    {
+      "name": "Talagang",
+      "tehsils": [
+        { "name": "Talagang", "file": "Talagang/talagang.json" },
+        { "name": "Lawa", "file": "Talagang/lawa.json" }
+      ]
+    },
+    {
+      "name": "Taunsa",
+      "tehsils": [
+        { "name": "Taunsa", "file": "Taunsa/taunsa.json" },
+        { "name": "Koh-e-Suleman", "file": "Taunsa/koh_e_suleman.json" },
+        { "name": "Vehova", "file": "Taunsa/vehova.json" }
+      ]
+    },
+    {
+      "name": "Toba Tek Singh",
+      "tehsils": [
+        { "name": "Toba Tek Singh", "file": "Toba_Tek_Singh/toba_tek_singh.json" },
+        { "name": "Gojra", "file": "Toba_Tek_Singh/gojra.json" },
+        { "name": "Kamalia", "file": "Toba_Tek_Singh/kamalia.json" },
+        { "name": "Pirmahal", "file": "Toba_Tek_Singh/pirmahal.json" }
+      ]
+    },
+    {
+      "name": "Vehari",
+      "tehsils": [
+        { "name": "Vehari", "file": "Vehari/vehari.json" },
+        { "name": "Burewala", "file": "Vehari/burewala.json" },
+        { "name": "Mailsi", "file": "Vehari/mailsi.json" }
+      ]
+    },
+    {
+      "name": "Wazirabad",
+      "tehsils": [
+        { "name": "Wazirabad", "file": "Wazirabad/wazirabad.json" },
+        { "name": "Alipur Chattha", "file": "Wazirabad/alipur_chattha.json" }
       ]
     }
   ]
