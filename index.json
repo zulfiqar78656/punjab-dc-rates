@@ -114,7 +114,7 @@
       "name": "Jhang",
       "tehsils": [
         { "name": "Jhang", "file": "Jhang/jhang.json" },
-        { "name": "Ahmadpur Sial", "file": "Jhang/ahmadpur_sial.json" },
+        { "name": "Ahmadpur Sial", "file": "Jhang/ahmad_pur_sial.json" },
         { "name": "18 Hazari", "file": "Jhang/18_hazari.json" },
         { "name": "Shorkot", "file": "Jhang/shorkot.json" }
       ]
