@@ -37,6 +37,18 @@
         { "name": "18 Hazari", "file": "Jhang/18_hazari.json" },
         { "name": "Shorkot", "file": "Jhang/shorkot.json" }
       ]
+    },
+    {
+      "name": "Rawalpindi",
+      "tehsils": [
+        { "name": "Rawalpindi", "file": "Rawalpindi/rawalpindi.json" },
+        { "name": "Gujar Khan", "file": "Rawalpindi/gujar_khan.json" },
+        { "name": "Kahuta", "file": "Rawalpindi/kahuta.json" },
+        { "name": "Kallar Syedan", "file": "Rawalpindi/kallar_syedan.json" },
+        { "name": "Taxila", "file": "Rawalpindi/taxila.json" },
+        { "name": "Rawalpindi Cantt", "file": "Rawalpindi/rawalpindi_cantt.json" },
+        { "name": "Rawalpindi Saddar", "file": "Rawalpindi/rawalpindi_saddar.json" }
+      ]
     }
   ]
 }
