@@ -49,6 +49,15 @@
         { "name": "Rawalpindi Cantt", "file": "Rawalpindi/rawalpindi_cantt.json" },
         { "name": "Rawalpindi Saddar", "file": "Rawalpindi/rawalpindi_saddar.json" }
       ]
+    },
+    {
+      "name": "Toba Tek Singh",
+      "tehsils": [
+        { "name": "Toba Tek Singh", "file": "Toba_Tek_Singh/toba_tek_singh.json" },
+        { "name": "Gojra", "file": "Toba_Tek_Singh/gojra.json" },
+        { "name": "Kamalia", "file": "Toba_Tek_Singh/kamalia.json" },
+        { "name": "Pirmahal", "file": "Toba_Tek_Singh/pir_mahal.json" }
+      ]
     }
   ]
 }
