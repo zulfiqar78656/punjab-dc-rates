@@ -53,10 +53,10 @@
     {
       "name": "Toba Tek Singh",
       "tehsils": [
-        { "name": "Toba Tek Singh", "file": "Toba_Tek_Singh/toba_tek_singh.json" },
-        { "name": "Gojra", "file": "Toba_Tek_Singh/gojra.json" },
-        { "name": "Kamalia", "file": "Toba_Tek_Singh/kamalia.json" },
-        { "name": "Pirmahal", "file": "Toba_Tek_Singh/pir_mahal.json" }
+        { "name": "Toba Tek Singh", "file": "Toba Tek Singh/toba_tek_singh.json" },
+        { "name": "Gojra", "file": "Toba Tek Singh/gojra.json" },
+        { "name": "Kamalia", "file": "Toba Tek Singh/kamalia.json" },
+        { "name": "Pirmahal", "file": "Toba Tek Singh/pir_mahal.json" }
       ]
     }
   ]
